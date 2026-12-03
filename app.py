@@ -126,7 +126,7 @@ else:
             raise ValueError("필요한 제품 정보가 없습니다")
     except (HTTPError, URLError, TimeoutError, OSError, ValueError):
         # 서버가 꺼져 있거나 응답이 올바르지 않을 때 친절하게 안내합니다.
-        st.info("제품 정보를 불러올 수 없어요. FastAPI 서버가 실행 중인지 확인한 뒤 다시 시도해 주세요.")
+        st.info("페달 API에 연결할 수 없어요. 배포 환경에서는 공개 API 주소를 PEDALS_API_URL로 설정해 주세요. 영업팀 매출 현황은 계속 이용할 수 있어요.")
         if st.button("다시 시도"):
             st.rerun()
     else:

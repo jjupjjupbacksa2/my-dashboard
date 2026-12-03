@@ -1,0 +1,21 @@
+# 가상 환경과 파이썬 캐시
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# 운영체제와 편집기 파일
+.DS_Store
+
+# 환경 변수, 비밀 설정 및 인증키
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+.streamlit/secrets.*.toml
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+service-account*.json
